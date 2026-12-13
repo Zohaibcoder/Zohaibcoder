@@ -19,7 +19,13 @@ report. **13 of 17 projects complete as of December 2026.**
 https://github.com/user-attachments/assets/16360741-0f24-46db-9e89-7e5b46102c4d
 
 - **[LQR Optimal Control](https://github.com/Zohaibcoder/control-systems-project-11)** — interactive Q/R tuner built in App Designer
+
+https://github.com/user-attachments/assets/7d23bae2-c5cf-4a97-8437-3d8f1a170adc
+
 - **[Kalman Filter Design](https://github.com/Zohaibcoder/control-systems-project-12)** — manual predict-correct loop vs. MATLAB's `kalman()`
+
+https://github.com/user-attachments/assets/6a93d3a9-b737-4e92-bdd0-ddde5cc8ea24
+
 - **[State-Space Modeling](https://github.com/Zohaibcoder/control-systems-project-09)** — aircraft pitch dynamics, foundation for 10–12
 
 
