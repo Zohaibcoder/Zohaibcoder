@@ -57,6 +57,7 @@ https://github.com/user-attachments/assets/6a93d3a9-b737-4e92-bdd0-ddde5cc8ea24
 
 ## 📬 Connect
 - 📧 **Email**: [zohaib77malik@gmail.com](mailto:zohaib77malik@gmail.com)
+- 📧 **Email (Outlook)**: [zebi1916@outlook.com](mailto:zebi1916@outlook.com)
 - 🔗 **ORCID**: [0009-0005-6757-1611](https://orcid.org/0009-0005-6757-1611)
 
 
