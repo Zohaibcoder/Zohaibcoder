@@ -8,16 +8,22 @@ from first principles to full aerospace flight control systems.
 
 Every project starts with a handwritten derivation, moves through MATLAB
 analysis and Simulink modeling, and ends with a professional engineering
-report. **13 of 17 projects complete as of September 2026.**
+report. **13 of 17 projects complete as of December 2026.**
 
 ---
 
 ## 🔭 Featured Projects
+
+- **[UAV Attitude Control System](https://github.com/Zohaibcoder/control-systems-project-13)** — coupled roll/pitch/yaw dynamics, sensor-realistic Kalman estimation, disturbance rejection and stress testing, with a SolidWorks → Simscape Multibody 3D visualization
+
+https://github.com/user-attachments/assets/16360741-0f24-46db-9e89-7e5b46102c4d
+
 - **[LQR Optimal Control](https://github.com/Zohaibcoder/control-systems-project-11)** — interactive Q/R tuner built in App Designer
 - **[Kalman Filter Design](https://github.com/Zohaibcoder/control-systems-project-12)** — manual predict-correct loop vs. MATLAB's `kalman()`
 - **[State-Space Modeling](https://github.com/Zohaibcoder/control-systems-project-09)** — aircraft pitch dynamics, foundation for 10–12
-- ...
 
+
+---
 ## 🗺️ Full Roadmap — Summer 2026
 | # | Project | Status |
 |---|---|---|
