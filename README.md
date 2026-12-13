@@ -10,6 +10,8 @@ Every project starts with a handwritten derivation, moves through MATLAB
 analysis and Simulink modeling, and ends with a professional engineering
 report. **13 of 17 projects complete as of December 2026.**
 
+https://github.com/user-attachments/assets/8326bc0e-7e90-42d1-8721-38766e1af118
+
 ---
 
 ## 🔭 Featured Projects
